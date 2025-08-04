@@ -1,0 +1,116 @@
+$ cd /workspace/dashboard
+$ find /workspace/dashboard -type f -name "*.js*" -o -name "*.html" | grep -v "node_modules" | sort
+
+/workspace/dashboard/eslint.config.js
+/workspace/dashboard/index.html
+/workspace/dashboard/package.json
+/workspace/dashboard/postcss.config.js
+/workspace/dashboard/src/App.jsx
+/workspace/dashboard/src/components/Dashboard.jsx
+/workspace/dashboard/src/components/Header.jsx
+/workspace/dashboard/src/components/Sidebar.jsx
+/workspace/dashboard/src/components/StatsCard.jsx
+/workspace/dashboard/src/components/charts/AreaChart.jsx
+/workspace/dashboard/src/components/charts/BarChart.jsx
+/workspace/dashboard/src/components/charts/BubbleChart.jsx
+/workspace/dashboard/src/components/charts/GaugeChart.jsx
+/workspace/dashboard/src/components/charts/LineChart.jsx
+/workspace/dashboard/src/components/charts/PieChart.jsx
+/workspace/dashboard/src/components/charts/RadarChart.jsx
+/workspace/dashboard/src/components/charts/TreeMap.jsx
+/workspace/dashboard/src/data/mockData.js
+/workspace/dashboard/src/main.jsx
+/workspace/dashboard/tailwind.config.js
+/workspace/dashboard/template_config.json
+/workspace/dashboard/vite.config.js
+$ cd /workspace/dashboard && pnpm i && pnpm run lint
+
+Lockfile is up to date, resolution step is skipped
+Already up to date
+
+╭ Warning ─────────────────────────────────────────────────────────────────────╮
+│                                                                              │
+│   Ignored build scripts: @metagptx/vite-plugin-source-locator, esbuild.      │
+│   Run "pnpm approve-builds" to pick which dependencies should be allowed     │
+│   to run scripts.                                                            │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+Done in 1.1s using pnpm v10.10.0
+
+> react-template@0.0.0 lint /workspace/dashboard
+> eslint ./src --quiet
+
+$ cd /workspace/dashboard && git status
+
+On branch master
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	modified:   ../.timeline.json
+
+no changes added to commit (use "git add" and/or "git commit -a")
+$ cd /workspace/dashboard && \
+git config --global user.name "Nishanth03042002" && \
+git config --global user.email "github-actions@github.com" && \
+git init && \
+git add . && \
+git commit -m "Initial commit: Court Data Fetcher & Mini-Dashboard" && \
+gh auth login --with-token < /dev/null || true && \
+gh repo create Nishanth03042002/Court_data_fetcher_and_Mini_Dashboard --public --source=. --push
+
+hint: Using 'master' as the name for the initial branch. This default branch name
+hint: is subject to change. To configure the initial branch name to use in all
+hint: of your new repositories, which will suppress this warning, call:
+hint: 
+hint: 	git config --global init.defaultBranch <name>
+hint: 
+hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+hint: 'development'. The just-created branch can be renamed via this command:
+hint: 
+hint: 	git branch -m <name>
+Initialized empty Git repository in /workspace/dashboard/.git/
+[master (root-commit) 86091a2] Initial commit: Court Data Fetcher & Mini-Dashboard
+ 34 files changed, 6601 insertions(+)
+ create mode 100644 .gitignore
+ create mode 100644 .mgx/config.yaml
+ create mode 100644 README.md
+ create mode 100644 eslint.config.js
+ create mode 100644 index.html
+ create mode 100644 package.json
+ create mode 100644 pnpm-lock.yaml
+ create mode 100644 postcss.config.js
+ create mode 100644 src/App.jsx
+ create mode 100644 src/components/CaseDetails.jsx
+ create mode 100644 src/components/CaseSearchForm.jsx
+ create mode 100644 src/components/Dashboard.jsx
+ create mode 100644 src/components/Documentation.jsx
+ create mode 100644 src/components/Header.jsx
+ create mode 100644 src/components/SearchHistory.jsx
+ create mode 100644 src/components/Sidebar.jsx
+ create mode 100644 src/components/StatsCard.jsx
+ create mode 100644 src/components/charts/AreaChart.jsx
+ create mode 100644 src/components/charts/BarChart.jsx
+ create mode 100644 src/components/charts/BubbleChart.jsx
+ create mode 100644 src/components/charts/GaugeChart.jsx
+ create mode 100644 src/components/charts/LineChart.jsx
+ create mode 100644 src/components/charts/PieChart.jsx
+ create mode 100644 src/components/charts/RadarChart.jsx
+ create mode 100644 src/components/charts/TreeMap.jsx
+ create mode 100644 src/data/mockData.js
+ create mode 100644 src/index.css
+ create mode 100644 src/main.jsx
+ create mode 100644 src/models/caseTypes.js
+ create mode 100644 src/utils/api.js
+ create mode 100644 src/utils/db.js
+ create mode 100644 tailwind.config.js
+ create mode 100644 template_config.json
+ create mode 100644 vite.config.js
+bash: line 19: gh: command not found
+bash: line 20: gh: command not found
+$ cd /workspace/dashboard && \
+git remote add origin https://github.com/Nishanth03042002/Court_data_fetcher_and_Mini_Dashboard.git && \
+git branch -M main && \
+git push -u origin main
+
+fatal: could not read Username for 'https://github.com': No such device or address

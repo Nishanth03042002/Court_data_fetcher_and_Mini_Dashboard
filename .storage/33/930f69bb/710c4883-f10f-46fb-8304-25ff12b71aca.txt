@@ -1,0 +1,16 @@
+$ cd /workspace/dashboard && ls src/components
+CaseDetails.jsx
+CaseSearchForm.jsx
+Dashboard.jsx
+Documentation.jsx
+Header.jsx
+SearchHistory.jsx
+Sidebar.jsx
+StatsCard.jsx
+charts
+$ cd /workspace/dashboard && pnpm run lint
+
+
+> react-template@0.0.0 lint /workspace/dashboard
+> eslint ./src --quiet
+

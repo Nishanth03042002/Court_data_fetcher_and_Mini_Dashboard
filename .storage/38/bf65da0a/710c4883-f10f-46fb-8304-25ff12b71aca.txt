@@ -1,0 +1,40 @@
+$ ls -la /workspace/dashboard
+total 27435
+drwxr-xr-x 176 root root   950272 Aug  4 06:02 .
+drwxr-xr-x 426 root root 26226688 Aug  4 06:13 ..
+drwxr-xr-x 130 root root   589824 Aug  3 04:59 .git
+drwxr-xr-x   4 root root    12288 Aug  3 04:59 .github
+-rw-r--r--   1 root root      253 Jun 16 08:19 .gitignore
+drwxr-xr-x   3 root root     8192 Aug  3 04:50 .mgx
+-rw-r--r--   1 root root      504 Jun 16 08:19 README.md
+-rw-r--r--   1 root root     1476 Jun 16 08:19 eslint.config.js
+-rw-r--r--   1 root root      307 Aug  3 04:43 index.html
+drwxr-xr-x  12 root root     4096 Aug  4 06:02 node_modules
+-rw-r--r--   1 root root     1073 Jul 15 23:45 package.json
+-rw-r--r--   1 root root   146540 Aug  3 04:44 pnpm-lock.yaml
+-rw-r--r--   1 root root       80 Jun 16 08:19 postcss.config.js
+drwxr-xr-x  30 root root   147456 Aug  3 04:45 src
+-rw-r--r--   1 root root      170 Jun 16 08:19 tailwind.config.js
+-rw-r--r--   1 root root      613 Jun 16 08:19 template_config.json
+-rw-r--r--   1 root root      331 Aug  3 04:59 vite.config.js
+$ cd /workspace/dashboard && git remote -v
+
+origin	https://github.com/Nishanth03042002/Court_data_fetcher_and_Mini_Dashboard.git (fetch)
+origin	https://github.com/Nishanth03042002/Court_data_fetcher_and_Mini_Dashboard.git (push)
+$ cd /workspace/dashboard && git status
+
+On branch main
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	modified:   src/components/Header.jsx
+
+no changes added to commit (use "git add" and/or "git commit -a")
+$ cd /workspace/dashboard && git add src/components/Header.jsx && git commit -m "Remove GitHub options from the header" && git push origin main
+
+[main 75ef8c0] Remove GitHub options from the header
+ 1 file changed, 11 deletions(-)
+fatal: could not read Username for 'https://github.com': No such device or address
+$ cd /workspace && zip -r Court_data_fetcher_and_Mini_Dashboard.zip dashboard
+
+bash: line 13: zip: command not found

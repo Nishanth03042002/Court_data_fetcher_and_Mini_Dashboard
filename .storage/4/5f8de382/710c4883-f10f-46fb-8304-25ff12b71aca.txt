@@ -1,0 +1,25 @@
+$ cd /workspace/dashboard
+$ find /workspace/dashboard -type f -name "*.js*" -o -name "*.html" | grep -v "node_modules" | sort
+
+/workspace/dashboard/eslint.config.js
+/workspace/dashboard/index.html
+/workspace/dashboard/package.json
+/workspace/dashboard/postcss.config.js
+/workspace/dashboard/src/App.jsx
+/workspace/dashboard/src/components/Dashboard.jsx
+/workspace/dashboard/src/components/Header.jsx
+/workspace/dashboard/src/components/Sidebar.jsx
+/workspace/dashboard/src/components/StatsCard.jsx
+/workspace/dashboard/src/components/charts/AreaChart.jsx
+/workspace/dashboard/src/components/charts/BarChart.jsx
+/workspace/dashboard/src/components/charts/BubbleChart.jsx
+/workspace/dashboard/src/components/charts/GaugeChart.jsx
+/workspace/dashboard/src/components/charts/LineChart.jsx
+/workspace/dashboard/src/components/charts/PieChart.jsx
+/workspace/dashboard/src/components/charts/RadarChart.jsx
+/workspace/dashboard/src/components/charts/TreeMap.jsx
+/workspace/dashboard/src/data/mockData.js
+/workspace/dashboard/src/main.jsx
+/workspace/dashboard/tailwind.config.js
+/workspace/dashboard/template_config.json
+/workspace/dashboard/vite.config.js
